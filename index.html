@@ -1,0 +1,441 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+  <title>Kumpulan Video Viral</title>
+
+  <!-- POPUNDER -->
+  <script src="https://pl29581027.effectivecpmnetwork.com/4d/cc/6c/4dcc6c0e5e64226e4cb432f2f8e2c09e.js"></script>
+
+  <style>
+    * {
+      box-sizing: border-box;
+    }
+
+    body {
+      margin: 0;
+      background: #fff;
+      font-family: Arial, Helvetica, sans-serif;
+      color: #111;
+    }
+
+    .container {
+      width: 100%;
+      max-width: 650px;
+      margin: auto;
+      padding: 25px 20px 50px;
+    }
+
+    /* GAMBAR ATAS */
+    .top-image {
+      width: 180px;
+      height: 180px;
+      margin: 0 auto 35px;
+      border-radius: 50%;
+      overflow: hidden;
+    }
+
+    .top-image img {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+    }
+
+    /* JUDUL */
+    h1 {
+      margin: 0 0 65px;
+      text-align: center;
+      font-size: 48px;
+      line-height: 1.05;
+      font-weight: 800;
+    }
+
+    /* PLAYER */
+    .player {
+      display: none;
+      margin-bottom: 40px;
+    }
+
+    .player.active {
+      display: block;
+    }
+
+    .player video {
+      width: 100%;
+      max-height: 500px;
+      display: block;
+      background: #000;
+      border-radius: 10px;
+    }
+
+    .timer {
+      text-align: center;
+      font-size: 20px;
+      margin-top: 15px;
+      font-weight: bold;
+    }
+
+    /* DAFTAR VIDEO */
+    .video-list {
+      display: flex;
+      flex-direction: column;
+      gap: 28px;
+    }
+
+    .video-item {
+      display: flex;
+      align-items: center;
+      color: #326b9d;
+      cursor: pointer;
+      padding: 0 5px;
+      text-decoration: none;
+    }
+
+    /* ICON PLAY */
+    .play-button {
+      flex: 0 0 62px;
+      width: 62px;
+      height: 62px;
+      border-radius: 50%;
+      background: #20cf68;
+
+      display: flex;
+      align-items: center;
+      justify-content: center;
+
+      margin-right: 22px;
+    }
+
+    .play-button::after {
+      content: "";
+      width: 0;
+      height: 0;
+      border-top: 9px solid transparent;
+      border-bottom: 9px solid transparent;
+      border-left: 14px solid white;
+      margin-left: 4px;
+    }
+
+    .video-title {
+      font-size: 30px;
+      line-height: 1.2;
+    }
+
+    /* JUMLAH VIDEO */
+    .video-count {
+      margin-top: 70px;
+      font-size: 25px;
+      text-align: center;
+    }
+
+    @media (max-width: 600px) {
+
+      .container {
+        padding: 20px 18px 45px;
+      }
+
+      .top-image {
+        width: 160px;
+        height: 160px;
+      }
+
+      h1 {
+        font-size: 40px;
+        margin-bottom: 55px;
+      }
+
+      .video-title {
+        font-size: 27px;
+      }
+
+      .video-count {
+        font-size: 23px;
+      }
+    }
+
+    @media (max-width: 400px) {
+
+      h1 {
+        font-size: 36px;
+      }
+
+      .play-button {
+        width: 58px;
+        height: 58px;
+        flex-basis: 58px;
+      }
+
+      .video-title {
+        font-size: 24px;
+      }
+    }
+  </style>
+</head>
+
+<body>
+
+<div class="container">
+
+  <!-- GAMBAR ATAS -->
+  <div class="top-image">
+    <img
+      src="https://jpcdn.it/img/0de786bb992cce50099a1b2919d90ee7.jpg"
+      alt="Video Viral"
+    >
+  </div>
+
+
+  <!-- JUDUL -->
+  <h1>
+    KUMPULAN VIDEO<br>
+    VIRAL
+  </h1>
+
+
+  <!-- PLAYER VIDEO -->
+  <div class="player" id="playerBox">
+
+    <video
+      id="videoPlayer"
+      controls
+      playsinline
+    ></video>
+
+    <div class="timer" id="timer">
+      Redirect dalam 15 detik
+    </div>
+
+  </div>
+
+
+  <!-- ========================= -->
+  <!-- 7 VIDEO -->
+  <!-- ========================= -->
+
+  <div class="video-list">
+
+
+    <!-- VIDEO 1 -->
+    <div
+      class="video-item"
+      onclick="playVideo(0)"
+    >
+      <span class="play-button"></span>
+      <span class="video-title">
+        Video Viral 01
+      </span>
+    </div>
+
+
+    <!-- VIDEO 2 -->
+    <div
+      class="video-item"
+      onclick="playVideo(1)"
+    >
+      <span class="play-button"></span>
+      <span class="video-title">
+        Video Viral 02
+      </span>
+    </div>
+
+
+    <!-- VIDEO 3 -->
+    <div
+      class="video-item"
+      onclick="playVideo(2)"
+    >
+      <span class="play-button"></span>
+      <span class="video-title">
+        Video Viral 3
+      </span>
+    </div>
+
+
+    <!-- VIDEO 4 -->
+    <div
+      class="video-item"
+      onclick="playVideo(3)"
+    >
+      <span class="play-button"></span>
+      <span class="video-title">
+        Video Viral 4
+      </span>
+    </div>
+
+
+    <!-- VIDEO 5 -->
+    <div
+      class="video-item"
+      onclick="playVideo(4)"
+    >
+      <span class="play-button"></span>
+      <span class="video-title">
+        Video Viral 5
+      </span>
+    </div>
+
+
+    <!-- VIDEO 6 -->
+    <div
+      class="video-item"
+      onclick="playVideo(5)"
+    >
+      <span class="play-button"></span>
+      <span class="video-title">
+        Video Viral 6
+      </span>
+    </div>
+
+
+    <!-- VIDEO 7 -->
+    <div
+      class="video-item"
+      onclick="playVideo(6)"
+    >
+      <span class="play-button"></span>
+      <span class="video-title">
+        Video Viral 7
+      </span>
+    </div>
+
+
+  </div>
+
+
+  <!-- JUMLAH VIDEO -->
+  <div class="video-count">
+    7 video • Pilih video untuk menonton
+  </div>
+
+</div>
+
+
+<script>
+
+  /* ==========================
+     7 LINK VIDEO
+     ========================== */
+
+  const videos = [
+
+    "https://cdn2.videy.co/UBX0ULqN1.mp4",
+
+    "https://cdn2.videy.co/KvETNsFQ1.mp4",
+
+    "https://cdn2.videy.co/D8A8MhNw1.mp4",
+
+    "https://cdn2.videy.co/GWKfLi201.mp4",
+
+    "https://cdn2.videy.co/1OEP6pvF1.mp4",
+
+    "https://cdn2.videy.co/w4GsYwzy1.mp4",
+
+    "https://cdn2.videy.co/bCHom5kN1.mp4"
+
+  ];
+
+
+  /* ==========================
+     DIRECT LINK
+     ========================== */
+
+  const directLink =
+    "https://www.effectivecpmnetwork.com/jajsmmts?key=3379e30611a4277cdd49864562b580a3";
+
+
+  let redirectTimer = null;
+
+
+  /* ==========================
+     PLAY VIDEO
+     ========================== */
+
+  function playVideo(index) {
+
+    const playerBox =
+      document.getElementById("playerBox");
+
+    const player =
+      document.getElementById("videoPlayer");
+
+    const timer =
+      document.getElementById("timer");
+
+
+    /* HENTIKAN TIMER SEBELUMNYA */
+
+    if (redirectTimer) {
+      clearInterval(redirectTimer);
+      redirectTimer = null;
+    }
+
+
+    /* TAMPILKAN PLAYER */
+
+    playerBox.classList.add("active");
+
+
+    /* MASUKKAN VIDEO YANG DIPILIH */
+
+    player.src = videos[index];
+
+    player.load();
+
+
+    /* PUTAR VIDEO */
+
+    player.play().catch(function() {
+      // Jika autoplay diblokir browser,
+      // pengguna dapat menekan tombol play.
+    });
+
+
+    /* RESET TIMER */
+
+    let seconds = 15;
+
+    timer.textContent =
+      "Redirect dalam " + seconds + " detik";
+
+
+    /* TIMER 15 DETIK */
+
+    redirectTimer = setInterval(function() {
+
+      seconds--;
+
+      timer.textContent =
+        "Redirect dalam " + seconds + " detik";
+
+
+      if (seconds <= 0) {
+
+        clearInterval(redirectTimer);
+
+        redirectTimer = null;
+
+
+        /* REDIRECT */
+
+        window.location.href = directLink;
+
+      }
+
+    }, 1000);
+
+
+    /* SCROLL KE PLAYER */
+
+    playerBox.scrollIntoView({
+      behavior: "smooth",
+      block: "center"
+    });
+
+  }
+
+</script>
+
+</body>
+</html>
